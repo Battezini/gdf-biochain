@@ -1,0 +1,27 @@
+{
+  "data": "2026-05-30",
+  "resultados": [
+    {
+      "nome": "NASA",
+      "emissao": 1254.68,
+      "absorcao": 757.38
+    },
+    {
+      "nome": "Copernicus",
+      "emissao": 1260.1,
+      "absorcao": 750
+    },
+    {
+      "nome": "Roscosmos",
+      "emissao": 1248.5,
+      "absorcao": 762
+    },
+    {
+      "nome": "CNSA",
+      "emissao": 1252,
+      "absorcao": 755
+    }
+  ],
+  "media_emissao": 1253.82,
+  "ativo_gerado": 802.2750000000001
+}

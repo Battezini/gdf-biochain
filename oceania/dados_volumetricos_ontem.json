@@ -1,0 +1,18 @@
+[
+  {
+    "hora": "14:22:05",
+    "lat": -32.5,
+    "lon": 152.2,
+    "eixo_z": -120.5,
+    "absorcao_gdf": 0.045,
+    "emissao_gdf": 0.012
+  },
+  {
+    "hora": "14:22:05",
+    "lat": -32.5,
+    "lon": 152.2,
+    "eixo_z": -1500,
+    "absorcao_gdf": 0.001,
+    "emissao_gdf": 0.025
+  }
+]
